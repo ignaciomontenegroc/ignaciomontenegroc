@@ -1,153 +1,97 @@
 # Ignacio Montenegro
 
-I build useful internet things, help people actually use AI, and occasionally make playing cards.
+[Website](https://ignaciomontenegro.com/en/) · [LinkedIn](https://www.linkedin.com/in/ignaciomontenegroc) · [X](https://x.com/imontenegroc)
 
-I am a founder and Commercial Engineering student at Universidad de los Andes in Santiago, Chile. Most of what I do sits somewhere between AI, community, product, education, growth, magic, and human behavior. I like tools that make people feel more capable, not more confused.
+At 10, I sold handmade soap to friends, family, and strangers in parks and plazas in Chile. My favorite part is still the same. You make something, put it in someone else’s hands, and find out if it matters to them.
 
-I never learned how to switch my curiosity off, so I build with it instead.
+Today I study Commercial Engineering at Universidad de los Andes in Santiago. I started coding with AI in 2025. Now I can turn an idea for an app into a working prototype in an afternoon.
 
-## Start Here
+**Sometimes I wonder what I would’ve built at 10 with the tools I have today.**
 
-<table>
-  <tr>
-    <td>
-      <a href="https://ignaciomontenegro.com"><b>Website</b></a><br>
-      <sub>ignaciomontenegro.com</sub>
-    </td>
-    <td>
-      <a href="https://www.linkedin.com/in/ignaciomontenegroc"><b>LinkedIn</b></a><br>
-      <sub>ignaciomontenegroc</sub>
-    </td>
-    <td>
-      <a href="https://x.com/imontenegroc"><b>X</b></a><br>
-      <sub>@imontenegroc</sub>
-    </td>
-    <td>
-      <a href="https://ignaciomontenegro.com/asesorias/"><b>AsesorIAs</b></a><br>
-      <sub>1:1 AI coaching</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://cachai.club"><b>Comunidad CachAI</b></a><br>
-      <sub>AI Community for Students</sub>
-    </td>
-    <td>
-      <a href="https://bytebybyte.si/"><b>ByteByByte</b></a><br>
-      <sub>Chile Chapter Lead</sub>
-    </td>
-    <td>
-      <a href="https://chais.cl/"><b>CHAIS</b></a><br>
-      <sub>Chile AI Safety</sub>
-    </td>
-    <td>
-      <a href="https://ignaciomontenegro.com/3d-cards/"><b>3D Cards</b></a><br>
-      <sub>Playing Cards</sub>
-    </td>
-  </tr>
-</table>
+That’s why I teach AI and lead **ByteByByte Chile**. I want a teenager who spots a problem at school to think, “I could build something to fix that,” and know where to start.
 
-## What I Am Building
+## What I’m building
 
 <table>
   <tr>
-    <td width="50%">
-      <b><a href="https://cachai.club">Comunidad CachAI</a></b><br>
-      A community I started in September 2026 for young people in Chile who want to learn AI together. Members share what they discover, ask questions, and help each other get past the "where do I even start" phase. Right now I am preparing PotencIA, a free online AI workshop shaped by what members told us they want to learn.
-    </td>
-    <td width="50%">
-      <b><a href="https://ignaciomontenegro.com/asesorias/">AsesorIAs</a></b><br>
-      My one-on-one AI coaching service. I help professionals and students use AI in their real work. Not theory. Not random prompt lists. The goal is simple: help people build judgment and independence with AI.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
       <b><a href="https://bytebybyte.si/">ByteByByte Chile</a></b><br>
-      Building the Chile chapter of ByteByByte from the ground up, focused on digital and AI literacy.
+      I’m recruiting volunteers to teach digital and AI skills through hands-on workshops. I want students to leave with something they built themselves.
     </td>
-    <td width="50%">
-      <b><a href="https://ignaciomontenegro.com">ignaciomontenegro.com</a></b><br>
-      My personal site and public identity layer. A bilingual home for my projects, experiments, and the weird mix of things I care about.
+    <td width="50%" valign="top">
+      <b><a href="https://cachai.club/en/">Comunidad CachAI</a></b><br>
+      I started CachAI so young people in Chile could learn AI together. Members’ questions shaped our free workshop, <a href="https://creations.ignaciomontenegro.com/PotencIA/">PotencIA</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://asesorias.ignaciomontenegro.com/?lang=en">AsesorIAs</a></b><br>
+      I teach AI one-on-one in English and Spanish. We start with a task you know well so you can tell when the AI gets something wrong.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://dadi.build/">DADI</a></b><br>
+      When a website has no API, DADI turns the steps you normally click through into tools an AI agent can use. I work on product direction and the interface.
     </td>
   </tr>
 </table>
 
-## Around The AI Ecosystem
+In 2026, I helped organize **OpenAI DevDay Exchange Santiago** and gave a talk on practical uses of ChatGPT agents.
 
-- **Founder of [Comunidad CachAI](https://cachai.club)**: A community for young people in Chile learning AI together, where members share discoveries, solve doubts, and learn from each other.
-- **Speaker at OpenAI DevDay Exchange Santiago (2026)**: Helped organize the event and gave a talk on practical uses of ChatGPT agents.
-- **Community Volunteer at [CHAIS (Chile AI Safety)](https://chais.cl/)**: I help keep the community active by surfacing news, research, and career opportunities in AI safety.
-- **Talking with builders**: I spend a lot of time meeting AI-native founders and community builders, trading notes on how people actually adopt these tools.
+## Two hackathons, two weeks apart
 
-## Things I Have Made
+I love hackathons. You meet people who know things you don’t, share what you know, and spend a weekend building something together. I wish more of our education felt like that.
 
 <table>
   <tr>
-    <td width="50%">
-      <b><a href="https://ignaciomontenegro.com/3d-cards/en">3D Playing Cards</a></b><br>
-      A limited edition of 1,500 numbered decks, made with the United States Playing Card Company. I funded production with a presale, then partnered with Murphy's Magic to distribute it worldwide. It is now stocked by 40+ magic retailers across North America, Europe, and Asia.
+    <td width="32%" valign="top">
+      <b>Platanus Hack</b><br>
+      November 2026<br>
+      <code>Finalist</code>
     </td>
-    <td width="50%">
-      <b><a href="https://popl.cl/en/">Popl Chile</a></b><br>
-      Founded in 2019. I brought Popl's digital business cards and NFC networking tools to Chile. I still like the idea that a small physical object can make an introduction smoother.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <b>Stress Straws Chile</b><br>
-      A triple-impact venture (2023 to 2025): Bamboo breathing straws that make stress relief simple, no meditation experience required.
-    </td>
-    <td width="50%">
-      <b><a href="https://github.com/ignaciomontenegroc/GitGraph">GitGraph</a></b><br>
-      A fun local Git history visualizer I built because I wanted a clearer way to see commits, branches, and repository state. Useful, but definitely more side quest than main project.
+    <td valign="top">
+      <b>Sub50</b> simulates how a blackout spreads across Chile’s power grid. It was my first hackathon. I worked on the interface, map animations, and pitch.
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <b>Other experiments</b><br>
-      Small tools, apps, landing pages, prompt systems, AI workflows, product memos, and business experiments. Some shipped. Some failed. All of them taught me something.
+    <td width="32%" valign="top">
+      <b>Hack Infra Futuro</b><br>
+      December 2026<br>
+      <code>Track winner</code>
+    </td>
+    <td valign="top">
+      <b>DADI</b> started as an AI shopping assistant. By the final pitch, we were showing how a mining supplier could use an agent to submit a quote for a truck rental.
     </td>
   </tr>
 </table>
 
-## What I Care About
+## Beyond the keyboard
 
-- AI-assisted building and agentic coding
-- Practical AI education and AI literacy
-- Community building (turning quiet groups into active ones)
-- AI safety and governance
-- Product strategy and user research
-- Growth, sales, positioning, and distribution
-- Behavioral economics, persuasion, and negotiation
-- Personal knowledge systems and research workflows
-- Close-up card magic, music, and drums (playing for over a decade)
+I consider myself a **philomath**, someone who loves learning for its own sake. I’m fascinated by how people make decisions. It’s what draws me to economics, marketing, and, oddly enough, close-up card magic.
 
-## How I Work
+I created [**3D Playing Cards**](https://3dplayingcards.com/en/). Put on the red-and-blue glasses and the artwork seems to float above the cards. I funded the print run through a presale and partnered with Murphy’s Magic to distribute the decks worldwide.
 
-I like learning by making things real. A rough prototype, a user conversation, or a broken workflow usually teaches me more than a long abstract plan.
+| Numbered decks | Magic shops | Continents |
+| :---: | :---: | :---: |
+| **1,500** | **40+** | **3** |
 
-I also treat AI agents as coworkers, not search boxes. Most of what I build now starts as a conversation with one.
+I’ve also played drums for over a decade, and my idea of winding down is a good documentary.
 
-## Quotes I Like
+## Tools I use a lot
 
-> "The people who are crazy enough to think they can change the world are the ones who do."
+Two side projects make it easier to work with AI agents. **Amta** gives my assistants a shared memory and wiki. **[File2X](https://github.com/ignaciomontenegroc/File2x)** lets them convert files locally with one command.
+
+`Codex` `Claude Code` `T3 Code` `ChatGPT` `GitHub` `Cloudflare` `Vercel` `Granola` `Wispr Flow`
+
+## Two lines I keep coming back to
+
+> “Because the people who are crazy enough to think they can change the world are the ones who do.”
 >
-> Steve Jobs
+> Apple’s *Think Different* campaign, voiced by Steve Jobs (1997)
 
-> "Strive not to be a success, but rather to be of value."
+> “Try not to become a man of success but rather try to become a man of value.”
 >
-> Albert Einstein
+> Albert Einstein, quoted in *LIFE* (1955)
 
-## Tools I Use A Lot
+---
 
-`ChatGPT` `Codex` `Claude Code` `T3 Code` `Grok Bot` `Vercel` `GitHub` `Wispr Flow` `Granola` `Membase` `Boardy` `Fabric` `Blip` `WhatsApp` `Excel`
-
-## Hardware I Use
-
-`reMarkable 2` `iPhone 13` `AirPods Pro 2` `HP Laptop` `HP Omen Monitor`
-
-## What I Am Looking For
-
-I want to meet people and teams working on AI tools, AI safety, product adoption, education, community, user research, growth, or strange new workflows that make people faster and more capable. I am especially drawn to high-agency, AI-native builders working on unusual, ambitious things.
-
-I do not fit perfectly into one box, and I am not trying to. I am most useful where building, thinking, teaching, and getting things in front of real users all overlap.
+If you’re building something cool, have an idea you’re excited about, or just want to chat, [I’d love to hear from you](https://www.linkedin.com/in/ignaciomontenegroc).
